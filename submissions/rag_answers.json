@@ -1,0 +1,22 @@
+{
+  "q0": "AuroraCalc exposes a Python API called `aurora",
+  "q1": "AuroraCalc exposes a Python API called `aurora",
+  "q2": "AuroraCalc exposes a Python API called `aurora",
+  "q3": "AuroraCalc exposes a Python API called `aurora",
+  "q4": "AuroraCalc exposes a Python API called `aurora",
+  "q5": "CobaltAuth supports PKCE for public clients",
+  "q6": "CobaltAuth supports PKCE for public clients",
+  "q7": "CobaltAuth supports PKCE for public clients",
+  "q8": "CobaltAuth supports PKCE for public clients",
+  "q9": "CobaltAuth supports PKCE for public clients",
+  "q10": "NebulaDB uses a CRDT-based replication protocol for offline-first apps",
+  "q11": "NebulaDB uses a CRDT-based replication protocol for offline-first apps",
+  "q12": "NebulaDB uses a CRDT-based replication protocol for offline-first apps",
+  "q13": "The default port for NebulaDB is 7342",
+  "q14": "NebulaDB provides role-based access control with three roles: reader, writer, admin",
+  "q15": "QuasarMQ acts as a message broker optimized for IoT telemetry",
+  "q16": "QuasarMQ acts as a message broker optimized for IoT telemetry",
+  "q17": "QuasarMQ acts as a message broker optimized for IoT telemetry",
+  "q18": "QuasarMQ supports QoS levels 0, 1, and 2 similar to MQTT",
+  "q19": "QuasarMQ acts as a message broker optimized for IoT telemetry"
+}

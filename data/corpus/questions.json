@@ -1,0 +1,216 @@
+[
+  {
+    "id": "q0",
+    "question": "State a key feature of AuroraCalc.",
+    "answers": [
+      "auroracalc",
+      "symbolic",
+      "math",
+      "library",
+      "polynomials"
+    ]
+  },
+  {
+    "id": "q1",
+    "question": "State a key feature of AuroraCalc.",
+    "answers": [
+      "factor",
+      "polynomials",
+      "over",
+      "integers",
+      "rationals"
+    ]
+  },
+  {
+    "id": "q2",
+    "question": "State a key feature of AuroraCalc.",
+    "answers": [
+      "auroracalc",
+      "exposes",
+      "python",
+      "called",
+      "aurora.poly",
+      "polynomial"
+    ]
+  },
+  {
+    "id": "q3",
+    "question": "State a key feature of AuroraCalc.",
+    "answers": [
+      "large",
+      "degrees",
+      "auroracalc",
+      "switches",
+      "fft-based",
+      "multiplication"
+    ]
+  },
+  {
+    "id": "q4",
+    "question": "Which library exports expressions to LaTeX?",
+    "answers": [
+      "AuroraCalc",
+      "auroracalc"
+    ]
+  },
+  {
+    "id": "q5",
+    "question": "State a key feature of CobaltAuth.",
+    "answers": [
+      "cobaltauth",
+      "oauth2",
+      "provider",
+      "tailored",
+      "internal",
+      "microservices"
+    ]
+  },
+  {
+    "id": "q6",
+    "question": "What token format does CobaltAuth issue for clients?",
+    "answers": [
+      "JWT",
+      "JWTs",
+      "jwt"
+    ]
+  },
+  {
+    "id": "q7",
+    "question": "State a key feature of CobaltAuth.",
+    "answers": [
+      "service-to-service",
+      "auth",
+      "uses",
+      "mutual",
+      "audience",
+      "restrictions"
+    ]
+  },
+  {
+    "id": "q8",
+    "question": "State a key feature of CobaltAuth.",
+    "answers": [
+      "cobaltauth",
+      "supports",
+      "pkce",
+      "public",
+      "clients"
+    ]
+  },
+  {
+    "id": "q9",
+    "question": "State a key feature of CobaltAuth.",
+    "answers": [
+      "revocation",
+      "events",
+      "streamed",
+      "kafka",
+      "topic",
+      "named"
+    ]
+  },
+  {
+    "id": "q10",
+    "question": "State a key feature of NebulaDB.",
+    "answers": [
+      "nebuladb",
+      "lightweight",
+      "document",
+      "store",
+      "built",
+      "edge"
+    ]
+  },
+  {
+    "id": "q11",
+    "question": "State a key feature of NebulaDB.",
+    "answers": [
+      "supports",
+      "json",
+      "documents",
+      "with",
+      "automatic",
+      "schema"
+    ]
+  },
+  {
+    "id": "q12",
+    "question": "State a key feature of NebulaDB.",
+    "answers": [
+      "nebuladb",
+      "uses",
+      "crdt-based",
+      "replication",
+      "protocol",
+      "offline-first"
+    ]
+  },
+  {
+    "id": "q13",
+    "question": "What is the default port for NebulaDB?",
+    "answers": [
+      "7342",
+      "port 7342"
+    ]
+  },
+  {
+    "id": "q14",
+    "question": "Name one role available in NebulaDB RBAC.",
+    "answers": [
+      "reader",
+      "writer",
+      "admin"
+    ]
+  },
+  {
+    "id": "q15",
+    "question": "State a key feature of QuasarMQ.",
+    "answers": [
+      "quasarmq",
+      "message",
+      "broker",
+      "optimized",
+      "telemetry"
+    ]
+  },
+  {
+    "id": "q16",
+    "question": "State a key feature of QuasarMQ.",
+    "answers": [
+      "implements",
+      "topic-based",
+      "publish/subscribe",
+      "model"
+    ]
+  },
+  {
+    "id": "q17",
+    "question": "State a key feature of QuasarMQ.",
+    "answers": [
+      "persistence",
+      "layer",
+      "based",
+      "append-only"
+    ]
+  },
+  {
+    "id": "q18",
+    "question": "What QoS levels does QuasarMQ support?",
+    "answers": [
+      "0, 1, 2",
+      "0 1 2",
+      "0-2"
+    ]
+  },
+  {
+    "id": "q19",
+    "question": "State a key feature of QuasarMQ.",
+    "answers": [
+      "command",
+      "view",
+      "topics",
+      "quasarmq",
+      "list"
+    ]
+  }
+]

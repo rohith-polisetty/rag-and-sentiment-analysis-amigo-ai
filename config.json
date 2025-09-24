@@ -1,0 +1,30 @@
+{
+  "data_paths": {
+    "rag_docs": "data/corpus/docs.jsonl",
+    "rag_questions": "data/corpus/questions.json",
+    "sentiment_train": "data/sentiment/train.csv",
+    "sentiment_dev": "data/sentiment/dev.csv",
+    "sentiment_test": "data/sentiment/test.csv"
+  },
+  "submissions": {
+    "rag_answers": "submissions/rag_answers.json",
+    "sentiment_predictions": "submissions/sentiment_test_predictions.csv"
+  },
+  "rag": {
+    "retrieval_method": "BM25",
+    "top_k": 1,
+    "answer_length_limit": 20
+  },
+  "sentiment": {
+    "vectorizer": {
+      "ngram_range": [1, 2],
+      "max_features": 20000,
+      "lowercase": true
+    },
+    "classifier": {
+      "type": "LogisticRegression",
+      "max_iter": 200,
+      "class_weight": "balanced"
+    }
+  }
+}

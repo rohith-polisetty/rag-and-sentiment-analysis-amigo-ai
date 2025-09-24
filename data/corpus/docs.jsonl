@@ -1,0 +1,20 @@
+{"id": "d0", "title": "AuroraCalc", "text": "For large degrees, AuroraCalc switches to FFT-based multiplication."}
+{"id": "d1", "title": "AuroraCalc", "text": "AuroraCalc exposes a Python API called `aurora.poly` for polynomial ops. It supports exporting expressions to LaTeX. AuroraCalc is a symbolic math library for polynomials. This is commonly used in production."}
+{"id": "d2", "title": "AuroraCalc", "text": "It can factor polynomials over the integers and rationals."}
+{"id": "d3", "title": "AuroraCalc", "text": "AuroraCalc community survey results will be published next quarter."}
+{"id": "d4", "title": "CobaltAuth", "text": "It issues JWTs signed with rotating keys managed by a KMS."}
+{"id": "d5", "title": "CobaltAuth", "text": "CobaltAuth is an OAuth2 provider tailored for internal microservices."}
+{"id": "d6", "title": "CobaltAuth", "text": "Service-to-service auth uses mutual TLS and audience restrictions."}
+{"id": "d7", "title": "CobaltAuth", "text": "CobaltAuth supports PKCE for public clients. Revocation events are streamed via a Kafka topic named `cobalt.revocations`."}
+{"id": "d8", "title": "CobaltAuth", "text": "CobaltAuth release notes mention minor UI tweaks and logging improvements."}
+{"id": "d9", "title": "CobaltAuth", "text": "CobaltAuth release notes mention minor UI tweaks and logging improvements."}
+{"id": "d10", "title": "CobaltAuth", "text": "CobaltAuth community survey results will be published next quarter."}
+{"id": "d11", "title": "NebulaDB", "text": "The default port for NebulaDB is 7342."}
+{"id": "d12", "title": "NebulaDB", "text": "NebulaDB uses a CRDT-based replication protocol for offline-first apps. NebulaDB is a lightweight document store built for edge devices."}
+{"id": "d13", "title": "NebulaDB", "text": "NebulaDB provides role-based access control with three roles: reader, writer, admin. It supports JSON documents with automatic schema inference. Defaults are sensible for most users."}
+{"id": "d14", "title": "NebulaDB", "text": "NebulaDB release notes mention minor UI tweaks and logging improvements."}
+{"id": "d15", "title": "QMQ", "text": "QuasarMQ supports QoS levels 0, 1, and 2 similar to MQTT."}
+{"id": "d16", "title": "Quasar MQ", "text": "The CLI command to view topics is `quasarmq topics list`. The persistence layer is based on an append-only log."}
+{"id": "d17", "title": "QuasarMQ", "text": "QuasarMQ acts as a message broker optimized for IoT telemetry."}
+{"id": "d18", "title": "QuasarMQ", "text": "It implements a topic-based publish/subscribe model."}
+{"id": "d19", "title": "Quasar MQ", "text": "Quasar MQ community survey results will be published next quarter."}
